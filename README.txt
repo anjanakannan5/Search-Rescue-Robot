@@ -1,4 +1,4 @@
-SEARCH & RESCUE ROBOT - STARTER PROJECT
+SEARCH & RESCUE ROBOT
 
 1. This is a starter template, not a recovered copy of your earlier files.
 2. Copy your trained models/best.pt into this project's models/ folder.
